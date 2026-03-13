@@ -282,6 +282,22 @@ labs:
     order: 420
     journeys: [developer]
 
+  csk-compliance-hub:
+    title: "Copilot Studio Kit: Compliance Hub"
+    difficulty: "Intermediate"
+    duration: 30
+    section: specialized
+    order: 425
+    journeys: [developer]
+
+  csk-component-library:
+    title: "Copilot Studio Kit: Component Library"
+    difficulty: "Intermediate"
+    duration: 30
+    section: specialized
+    order: 427
+    journeys: [developer]
+
   mcp-qualify-lead:
     title: "MCP Qualify Lead"
     difficulty: "Intermediate"
@@ -420,6 +436,8 @@ journeys:
         measure-success,
         pipelines-and-source-control,
         copilot-studio-kit,
+        csk-compliance-hub,
+        csk-component-library,
         mcp-qualify-lead,
         guildhall-custom-mcp,
         dataverse-mcp-connector,
